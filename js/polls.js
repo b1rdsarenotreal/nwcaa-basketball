@@ -16,8 +16,8 @@
 // settings, so they carry into later seasons), remove added voters, and
 // edit any published poll.
 
-import { rng, normal, hashStr, clamp } from './util.js?v=20261214161446';
-import { records, rpi, rating, indexName, usesNet, isFinal, winnerOf, isTie } from './standings.js?v=20261214161446';
+import { rng, normal, hashStr, clamp } from './util.js?v=20261214234816';
+import { records, rpi, rating, indexName, usesNet, isFinal, winnerOf, isTie } from './standings.js?v=20261214234816';
 
 export const DEFAULT_POLL_SIZE = 15;
 export const POLL_SIZES = [10, 15, 20, 25];

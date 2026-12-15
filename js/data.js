@@ -11,10 +11,10 @@
 // program's usual level on that scale (UConn 96, South Carolina 95, LSU 90 ...
 // Delaware State 50); Minnesota Duluth is a Division II program in real life.
 
-import { DEFAULT_LOGOS } from './logo-import.js?v=20261214161446';
-import { foundingChanges, playsHere } from './founding.js?v=20261214161446';
+import { DEFAULT_LOGOS } from './logo-import.js?v=20261214234816';
+import { foundingChanges, playsHere } from './founding.js?v=20261214234816';
 // For the tests: the same module instance the app uses.
-export { setFounding } from './founding.js?v=20261214161446';
+export { setFounding } from './founding.js?v=20261214234816';
 
 export const START_YEAR = 2030;
 

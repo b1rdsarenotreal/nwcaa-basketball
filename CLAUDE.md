@@ -109,6 +109,13 @@ here aren't ported there, or theirs here, unless the owner asks.
   column, the result opening the box score); Postseason → Full bracket
   (`renderBoard`). Navy `--board`, gold `--optic`; Oswald, Saira Condensed,
   Inter.
+- Game cards (`gameCard` in `js/ui.js`, design D, the same as NWCAA
+  Volleyball's, the owner's ask, Dec. 2026): a conference game's top strip is
+  filled with the conference's color, its logo and "<Name> Conference"; any
+  other game's strip is plain with the event; the status at the right.
+  Square team logos, the poll rank, and under each name the record
+  (`recordLine`: overall, then the conference record once conference play
+  has begun); each period's score with the period's winner darker, and a modest final.
 - On-screen text says "game".
 - Women's and men's: `league.side` is 'women' or 'men', each with its own
   save key (`js/store.js`), team rows and coaches (`js/data.js`, edited
